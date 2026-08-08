@@ -2,7 +2,7 @@ Flask==3.0.3
 flask-cors==4.0.1
 pandas==2.2.2
 numpy==1.26.4
-scikit-learn==1.4.2
+scikit-learn==1.6.1
 xgboost==2.0.3
 catboost==1.2.5
 lime==0.2.0.1
