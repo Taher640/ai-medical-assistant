@@ -1,3 +1,4 @@
+import os
 # -*- coding: utf-8 -*-
 """
 AI Medical Assistant - Backend API
@@ -446,4 +447,4 @@ def report():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)), debug=False)
