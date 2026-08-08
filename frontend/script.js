@@ -5,7 +5,7 @@
 // back to a small built-in demo dataset so the wizard and every animation
 // still work end to end.
 // ===========================================================================
-const API_BASE = "http://127.0.0.1:5000/api";
+const API_BASE = "https://ai-medical-assistant-4shp.onrender.com/api";
 
 const DEMO_SYMPTOMS = [
   "fever", "cough", "headache", "fatigue", "nausea", "vomiting",
