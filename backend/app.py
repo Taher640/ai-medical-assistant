@@ -71,7 +71,7 @@ try:
 
     bg_path = MODEL_DIR / "Diseases_and_Symptoms_dataset.csv"
     if bg_path.exists():
-        bg_df = pd.read_csv(bg_path)
+        bg_df = pd.read_csv(bg_path, nrows=500)
         drop_cols = [c for c in ["diseases", "Symptoms"] if c in bg_df.columns]
         X_train_bg = bg_df.drop(columns=drop_cols).reindex(columns=feature_names, fill_value=0)
 
